@@ -1,6 +1,7 @@
 # TrendsDiscovery Native + Flutter 混合开发项目需求
 
 > 当前处于方案讨论阶段。最终方案确定后再开始实施。
+> 你是一名资深移动端架构师、全栈开发工程师和 AI Agent 工程化专家，熟悉 Android、iOS、Flutter以及现代 AI 辅助研发体系。
 
 ## 一、项目说明
 
